@@ -25,6 +25,18 @@
         <button class="w-full bg-blue-600 text-white py-3 rounded">
           Inloggen
         </button>
+        <div class="mt-6 text-center border-t pt-6">
+          <p class="text-gray-500 mb-2">
+            Heb je nog geen account?
+          </p>
+
+          <RouterLink
+            to="/register"
+            class="inline-block bg-gray-100 hover:bg-gray-200 px-5 py-2 rounded-lg font-medium transition"
+          >
+            Account aanmaken
+          </RouterLink>
+        </div>
       </form>
     </section>
   </DefaultLayout>
