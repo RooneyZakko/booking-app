@@ -3,8 +3,17 @@
     <nav class="bg-white shadow px-6 py-4">
       <div class="max-w-7xl mx-auto flex justify-between items-center">
         <!-- Logo -->
-        <RouterLink to="/" class="text-2xl font-bold text-blue-600">
-          Event Booking
+        <RouterLink
+            to="/"
+            class="flex items-center gap-3"
+          >
+            <img
+              :src="logo"
+              alt="Event Booking"
+              class="h-20 w-auto"
+            />
+
+            
         </RouterLink>
 
         <!-- Desktop Menu -->
@@ -137,6 +146,7 @@
 import { ref } from 'vue'
 import { useRouter } from 'vue-router'
 import { useAuthStore } from '@/stores/authStore'
+import logo from '@/assets/images/logo.png'
 
 const router = useRouter()
 const auth = useAuthStore()
